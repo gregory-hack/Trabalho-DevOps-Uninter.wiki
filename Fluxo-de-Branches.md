@@ -19,6 +19,8 @@ As mensagens de commit seguem um padrão descritivo, indicando o tipo de altera�
 - `docs:` — alterações em documentação (README, Wiki)
 - `merge:` — commits de finalização de merge entre branches
 - `chore:` — tarefas de manutenção e configuração (ajustes no `.gitignore`, dependências)
+- `test:` — criação ou ajuste de testes automatizados (`test: corrige teste de geração de html`)
+
 ## Resolução de conflitos
 
 Durante a integração entre as branches `main` e `desenvolvimento`, foi necessário 
